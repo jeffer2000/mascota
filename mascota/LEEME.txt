@@ -1,0 +1,19 @@
+MASCOTA VERDE - mod de Fabric para Minecraft 1.21.11
+
+COMO COMPILARLO (solo necesitas el JDK 21)
+1. Descomprime esta carpeta en Documentos.
+2. Abre una terminal dentro de la carpeta (en el explorador, escribe cmd en la barra de direcciones y Enter).
+3. Escribe:  gradlew.bat build
+   La primera vez tarda varios minutos porque baja Minecraft y Fabric.
+4. El mod queda en build\libs\mascotaverde-1.0.0.jar (NO uses el que dice -sources).
+5. Copia ese .jar a la carpeta mods de Minecraft. Tambien necesitas Fabric API en esa carpeta.
+
+PARA PROBARLO SIN INSTALAR NADA:  gradlew.bat runClient
+
+COMO USARLA EN EL JUEGO
+- Invocala con el comando:  /summon mascotaverde:mascota
+- Dale una manzana con clic derecho para domesticarla.
+- Con la mano vacia y clic derecho se sienta o se levanta.
+- Te sigue, ataca a los mobs hostiles (menos creepers) y te defiende si te pegan.
+- Cuando esta peleando y le queda la mitad de vida, se transforma: crece, pega mas fuerte
+  y cambia de color por 20 segundos.

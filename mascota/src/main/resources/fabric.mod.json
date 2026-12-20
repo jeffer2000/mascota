@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "mascotaverde",
+	"version": "${version}",
+	"name": "Mascota Verde",
+	"description": "Una mascota verde que te sigue, te defiende de los mobs y se transforma cuando la pelea se pone dificil.",
+	"authors": ["Tu nombre"],
+	"license": "CC0-1.0",
+	"icon": "assets/mascotaverde/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.mascota.MascotaMod"],
+		"client": ["com.mascota.client.MascotaModClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
